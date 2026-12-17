@@ -1,0 +1,6 @@
+{
+  "name": "MarketHub",
+  "description": "Discover local restaurants, supermarkets, bakeries, and specialty shops. Browse menus, build your cart, and send orders directly to vendors via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
